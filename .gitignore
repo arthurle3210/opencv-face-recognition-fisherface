@@ -1,0 +1,7 @@
+# ignore dataset (images, privacy)
+dataset/
+
+# Training data and models
+fisherface_model.yml
+lbph_model.yml
+labels.json
